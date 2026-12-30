@@ -2,6 +2,20 @@
     "format":  1,
     "modules":  [
                     {
+                        "id":  "hongguo",
+                        "name":  "红果",
+                        "version":  "1.0.1",
+                        "description":  "短剧 · 漫剧 · AI 剧 · 听书（支持热播榜、弹幕、搜索与高清直连播放）",
+                        "api":  1,
+                        "adult":  false,
+                        "repo":  "CykAnnos/pikachu-hongguo",
+                        "tag":  "v1.0.1",
+                        "sha256":  {
+                                       "manifest.json":  "370bbf44fe66c3ecd85758427362134617e48a769678ee6d05c9197068ab8b47",
+                                       "main.js":  "4ea51aea0f64beda79437142ed8d6f90e67c1b9e935fe984e4360d6abe3152c9"
+                                   }
+                    },
+                    {
                         "id":  "pikachu_duanju",
                         "name":  "精选短剧",
                         "version":  "1.0.0",
