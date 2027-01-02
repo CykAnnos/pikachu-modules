@@ -1,0 +1,29 @@
+{
+  "id": "pikachu_riju",
+  "name": "专业日剧",
+  "version": "1.0.0",
+  "description": "国内直连专业日剧站源（聚合 U酷日剧 + 360日本剧 + 金鹰日剧三库，含最新日剧、日韩综艺与日本动漫，封面清晰、跨库搜索与高清直连播放）",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "baseUrl": "https://api.ukuapi88.com",
+  "hosts": [
+    "api.ukuapi88.com",
+    "*.ukuapi88.com",
+    "*.ukubf5.com",
+    "*.ukubf8.com",
+    "360zyzz.com",
+    "*.360zyzz.com",
+    "www.imgzy360.com",
+    "*.maowushi.com",
+    "*.guoluche.com",
+    "jyzyapi.com",
+    "*.jyzyapi.com",
+    "*.jinyingimg.com",
+    "*.jinyingimage.com",
+    "*.kuktxu.com"
+  ],
+  "capabilities": [
+    "search"
+  ]
+}

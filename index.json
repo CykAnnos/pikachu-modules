@@ -8,12 +8,13 @@
                         "description":  "短剧 · 漫剧 · AI 剧 · 听书（支持热播榜、弹幕、搜索与高清直连播放）",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-hongguo",
-                        "tag":  "v1.0.1",
+                        "repo":  "CykAnnos/pikachu-modules",
+                        "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "370bbf44fe66c3ecd85758427362134617e48a769678ee6d05c9197068ab8b47",
                                        "main.js":  "4ea51aea0f64beda79437142ed8d6f90e67c1b9e935fe984e4360d6abe3152c9"
-                                   }
+                                   },
+                        "path":  "modules/hongguo"
                     },
                     {
                         "id":  "pikachu_duanju",
@@ -22,12 +23,13 @@
                         "description":  "国内直连精选短剧（聚合 U酷短剧 + 360爽文短剧双库，封面清晰、无限翻页、搜索与 720P/1080P 直连播放）",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-duanju",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "3de78c18a8497e561c8569b4c0203b9cb5b047492277825b945e3496786d71cc",
                                        "main.js":  "5097debedc81e33517bb56eceb311db83ca592c02aabebcbc6bc4a826c0f7a46"
-                                   }
+                                   },
+                        "path":  "modules/pikachu_duanju"
                     },
                     {
                         "id":  "pikachu_riju",
@@ -36,12 +38,13 @@
                         "description":  "国内直连专业日剧站源（聚合 U酷日剧 + 360日本剧 + 金鹰日剧三库，含最新日剧、日韩综艺与日本动漫，封面清晰、跨库搜索与高清直连播放）",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-riju",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "63cc6b608c963a9170992360fff029a15411e6dc2496177707e410825f8e072d",
                                        "main.js":  "f006bbe8affa2c27101777196d06bce04e70dcc4e075dbf59606f9143e62be1b"
-                                   }
+                                   },
+                        "path":  "modules/pikachu_riju"
                     },
                     {
                         "id":  "yinhuadm",
@@ -50,12 +53,13 @@
                         "description":  "樱花动漫源：全部/国产/日本/欧美动漫分类，进入后含 新片上线/排行榜/今日更新 三个子分类（新片上线、排行榜取自官网分类库的时间/人气排序）；另有追番周表、今日更新、热榜，支持搜索与多线路 HLS",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-yinhuadm",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "8216bd17b688bbedef6809f5ed00d15374a4b3c3e78b48a304d59b072c49a741",
                                        "main.js":  "6cd9b558aee46396f9f73355d113d6ea7a9ba0154819dd0e7eb7eccd5b39a4c1"
-                                   }
+                                   },
+                        "path":  "modules/yinhuadm"
                     },
                     {
                         "id":  "girigirilove",
@@ -64,12 +68,13 @@
                         "description":  "GiriGiri愛動漫（bg.girigirilove.com）：日番／美番／劇場版／真人番劇分類篩選（排序／類型／季度／語言／改編／版本／年份）、演員、免驗證碼搜尋、搜尋建議、推薦流、首選線路 HLS 播放",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-girigirilove",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "6fc47561b99c93b878704f784ecc67e8ca98f615c65c76cb313142b6fcb88e59",
                                        "main.js":  "344b0e240491edd1f6bbdb31353c9736cdf4e3973bd074ba2d737be60377a273"
-                                   }
+                                   },
+                        "path":  "modules/girigirilove"
                     },
                     {
                         "id":  "dramasq",
@@ -78,12 +83,13 @@
                         "description":  "DramasQ 韓劇/台劇/陸劇/日劇/美劇線上看，支援分類、地區子分類、搜索、詳情頁封面抓取，以及最多 12 路片源並行探活優選與播放器內切換視頻流",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-dramasq",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "0db94f3c485d7ce9ff0e7f135f532033850679e82a75cbfec60983a01d551a19",
                                        "main.js":  "e933c79b165c73d49eed712b7f7605f65cd4cf9ae0c953bda56baaf0e2308451"
-                                   }
+                                   },
+                        "path":  "modules/dramasq"
                     },
                     {
                         "id":  "jinying",
@@ -92,12 +98,13 @@
                         "description":  "金鹰资源：MacCMS 采集接口，12 万条片库，分类、搜索、详情与播放。",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-jinying",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "13452f4ad02689ba7e76166005df391c779bea785b754f0bbdaf4ca97147a8e0",
                                        "main.js":  "965904403fa4153b9ad0d27d4b39f94419c09de39aa01944b52b8d9dcabff19a"
-                                   }
+                                   },
+                        "path":  "modules/jinying"
                     },
                     {
                         "id":  "uku",
@@ -106,12 +113,13 @@
                         "description":  "U酷资源：MacCMS 采集接口，ukyun + ukm3u8 双线路，分类、搜索、详情与播放。",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-uku",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "3cb0021798dc71c3e4feca481241317b79047a4f9cf1ac96c4e2e6d8dd0a2fc3",
                                        "main.js":  "de665564c7f43c90890d314f304ddc43bae4c9dbe8c908184ced39f60873e405"
-                                   }
+                                   },
+                        "path":  "modules/uku"
                     },
                     {
                         "id":  "zy360",
@@ -120,12 +128,13 @@
                         "description":  "360资源：MacCMS 采集接口，360zy 线路，分类、搜索、详情与播放。",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-zy360",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "be9d4f2c5d89fdd1c6787eb76a4cd4bdb3864bd26b1c18eb86649b398279a86a",
                                        "main.js":  "9e21c538532463d3de4531f850888ef6f39e1b98925de718e283ecfa327db678"
-                                   }
+                                   },
+                        "path":  "modules/zy360"
                     },
                     {
                         "id":  "juchangtv",
@@ -134,12 +143,13 @@
                         "description":  "剧场TV 影视源，支持电影、电视剧、综艺、动漫、纪录片、短剧、体育 7 大频道与二级分类排序、全站搜索、标签筛选、平台专题、榜单热搜、相关推荐、评论、账号登录注册与云端收藏/历史同步，以及按网页顺序映射多线路画质档位（游客最多 8 档、登录最多 12 档）与播放期自动切线。",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-juchangtv",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "71a6a41e420f9fa5fc4d183441652493a3de0d795fab63365a0c5f968023c970",
                                        "main.js":  "8b6a3ee857fe32c24fc2a8aac8eea98e3c7bf02d65944e54edcd8203a9a80707"
-                                   }
+                                   },
+                        "path":  "modules/juchangtv"
                     },
                     {
                         "id":  "kankanya",
@@ -148,12 +158,13 @@
                         "description":  "看看鸭影视，支持多站点线路切换、全频道细分分类与地区/题材/年份标签筛选、多维排行榜与热搜、相关推荐，并将各播放线路映射为播放器画质档位（探活选优+播放期自动切线）",
                         "api":  1,
                         "adult":  false,
-                        "repo":  "CykAnnos/pikachu-kankanya",
+                        "repo":  "CykAnnos/pikachu-modules",
                         "tag":  "v1.0.0",
                         "sha256":  {
                                        "manifest.json":  "957a18583a13952a2cb01cc710c94e9b3f7ef08a12fd02ab6d8eb4120296dd3b",
                                        "main.js":  "1c6c6a8922533eaf956dea073a6dec48298a73690c8d999663ca16a59c6911ce"
-                                   }
+                                   },
+                        "path":  "modules/kankanya"
                     },
                     {
                         "id":  "ikanbot",

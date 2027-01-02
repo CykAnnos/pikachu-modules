@@ -1,0 +1,24 @@
+{
+  "id": "pikachu_duanju",
+  "name": "精选短剧",
+  "version": "1.0.0",
+  "description": "国内直连精选短剧（聚合 U酷短剧 + 360爽文短剧双库，封面清晰、无限翻页、搜索与 720P/1080P 直连播放）",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "baseUrl": "https://api.ukuapi88.com",
+  "hosts": [
+    "api.ukuapi88.com",
+    "*.ukuapi88.com",
+    "*.ukubf5.com",
+    "*.ukubf8.com",
+    "360zyzz.com",
+    "*.360zyzz.com",
+    "www.imgzy360.com",
+    "*.maowushi.com",
+    "*.guoluche.com"
+  ],
+  "capabilities": [
+    "search"
+  ]
+}
