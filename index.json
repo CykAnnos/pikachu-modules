@@ -2,6 +2,21 @@
     "format":  1,
     "modules":  [
                     {
+                        "id":  "pikachu_cctv",
+                        "name":  "央视卫视直播",
+                        "version":  "1.0.0",
+                        "description":  "中国电视高清直播：涵盖 CCTV-1 至 CCTV-17 全套央视频道、全国省级卫视、央视付费、电影体育与地方台，自动拉取每日测速 IPv4 线路并支持多线路秒切。",
+                        "api":  1,
+                        "adult":  false,
+                        "repo":  "CykAnnos/pikachu-modules",
+                        "tag":  "v1.0.1",
+                        "path":  "modules/pikachu_cctv",
+                        "sha256":  {
+                                       "manifest.json":  "2c68fc0ccfc2e2801aba26c1e5986ad5564391ce6a12697936136c850a3b6ee6",
+                                       "main.js":  "0824a2fec8172196262cd79d269e84a325ec14ab4aed39136535acda100b4c4e"
+                                   }
+                    },
+                    {
                         "id":  "hongguo",
                         "name":  "红果",
                         "version":  "1.0.1",
